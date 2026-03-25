@@ -1,0 +1,60 @@
+# Chisel/Mill 编译产物
+out/
+target/
+project_foo/target/
+generated/
+.delombok/
+
+# Vivado 生成文件
+*.jou
+*.log
+*.str
+*.webtalk
+*.wdb
+*.hw
+*.runs
+*.cache
+*.ip_user_files
+*.sim
+*.xpr
+*.xsa
+*.hdf
+*.bit
+*.ltx
+*.lpr
+*.pb
+
+# Vitis/SDK 生成文件
+Debug/
+Release/
+*.elf
+*.o
+*.a
+*.so
+*.bin
+*.bif
+*.mss
+*.bmm
+*.mem
+*.map
+
+# 临时文件
+*.tmp
+*.bak
+*~
+*.swp
+.DS_Store
+*.swp
+*.swo
+
+# IDE 配置
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# 日志文件
+*.log
+*.history
