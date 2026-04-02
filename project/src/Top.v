@@ -207,7 +207,7 @@ module Top (
   wire UVL_IN;
   UVL uvl_1(
     .io_UVL(UVL),
-    .io_UVL_IN(UVL_INU)
+    .io_UVL_IN(UVL_IN)
   );
   
   
